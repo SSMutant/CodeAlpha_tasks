@@ -1,0 +1,3 @@
+S1001|Alice Smith|20|Female|Computer Science|A|alice.smith@university.edu|+1234567890|Java:92.5,Python:87.0,Database:78.0,Operating System:88.0,Computer Networks:91.5
+S1002|Bob Johnson|21|Male|Computer Science|B|bob.johnson@university.edu|+1987654321|Java:45.0,Python:55.0,Database:50.0,Operating System:48.0,Computer Networks:52.0
+S1003|Charlie Brown|22|Male|Information Technology|C|charlie.brown@email.com|+1122334455|Java:75.0,Python:80.0,Database:85.0,Operating System:90.0,Computer Networks:95.0
